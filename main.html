@@ -1,11 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    Hello
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Issues Tracker</title>
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- === -->
+    <!-- daisyUI cdn-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- ==== -->
+      <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+<!-- ===== -->
+
+    <!--  sm:flex-row sm:max-w-sm  sm:justify-center-->
+  </head>
+  <body>
+    <nav class="flex justify-between w-full max-w-7xl mx-auto pt-4">
+      <div class="left-nav flex items-center gap-2">
+        <img class="w-10" src="./assets/github-logo.png" alt="" />
+        <div class="font-semibold text-xl">Github issues Tracker</div>
+      </div>
+
+      <div class="right-nav relative">
+        <i class="fa-brands fa-sistrix absolute text-gray-400 left-3 top-[47%] 
+        -translate-y-1/2"></i>
+        <input type="text" class="rounded px-2 py-1 pl-8 border-gray-300 text-gray-600 " placeholder="Search issue" />
+        <button class="bg-purple-800 px-2 py-1 text-white rounded "> <i class="fa-solid fa-plus text-sm "></i> New Issue</button>
+      </div>
+    </nav>
+
+    <script src="/script.js"></script>
+  </body>
 </html>
