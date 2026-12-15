@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Issues Tracker - SIGN IN</title>
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- === -->
+    <!-- daisyUI cdn-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- ==== -->
+  </head>
+  <body>
+    <main>
+      <section
+        class="login-section border border-[#E4E4E7] shadow-md max-w-sm mx-auto"
+      >
+        <div class="text-center col-span-full rounded-xl py-10 space-y-3">
+          <img class="mx-auto" src="./assets/github-logo.png" />
+          <h2 class="font-bold text-xl">GitHub Issues Tracker</h2>
+
+          <p class="text-xl font-medium text-gray-500">
+            Sign in to manage your issues
+          </p>
+        </div>
+        <!-- ======= -->
+
+        <fieldset class="p-6 mx-auto max-w-sm">
+          <label for="username" class="label text-black mb-2"> Username </label>
+
+          <input
+            type="email"
+            name="username"
+            id="username-btn"
+            class="input w-full mb-4"
+            placeholder="Enter Username"
+          />
+
+          <label for="password" class="label text-black block mb-2">
+            Password
+          </label>
+
+          <input
+            type="password"
+            name="password"
+            id="password-btn"
+            class="input w-full mb-4"
+            placeholder="Enter Password"
+            required
+          />
+
+          <button
+            type="button"
+            id="sign-in-btn"
+            class="mt-2 w-full py-2 rounded-md text-white shadow-sm bg-purple-700"
+          >
+            Sign in
+          </button>
+        </fieldset>
+
+        <div class="flex items-center">
+          <hr class="flex-1 border-gray-300" />
+
+          <span class="text-black">OR</span>
+
+          <hr class="flex-1 border-gray-300" />
+        </div>
+        <div class="credentials flex flex-col items-center max-w-sm pb-10">
+          <div>Demo credentials</div>
+
+          <div class="bg-slate-50 rounded py-3 px-22">
+            <div class="demo-crd">
+              <div><span>Username : </span>admin</div>
+              <div><span>Password : </span>admin123</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- 
+
+    -->
+    <script src="/script.js"></script>
+  </body>
+</html>
