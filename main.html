@@ -24,10 +24,10 @@
     />
 <!-- ===== -->
 
-    <!--  sm:flex-row sm:max-w-sm  sm:justify-center-->
+    
   </head>
   <body>
-    <nav class="flex justify-between w-full max-w-7xl mx-auto pt-4">
+    <nav class="flex sm:justify-between items-center w-full sm:max-w-7xl mx-auto pt-4 flex-col gap-4 sm:flex-row ">
       <div class="left-nav flex items-center gap-2">
         <img class="w-10" src="./assets/github-logo.png" alt="" />
         <div class="font-semibold text-xl">Github issues Tracker</div>
@@ -40,6 +40,19 @@
         <button class="bg-purple-800 px-2 py-1 text-white rounded "> <i class="fa-solid fa-plus text-sm "></i> New Issue</button>
       </div>
     </nav>
+
+    <main class="pt-10 ">
+      <!-- bg-purple-800 text-white -->
+        <div class="tab-div tab-div shadow-[0_0_15px_rgba(0,0,0,0.1)] py-4 flex gap-3 items-center mx-auto w-[85%] justify-center sm:justify-start">
+            <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded "> All</button>
+            <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded "> Open</button>
+            <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded "> Closed</button>
+
+
+        </div>
+
+
+    </main>
 
     <script src="/script.js"></script>
   </body>
