@@ -14,7 +14,7 @@
       type="text/css"
     />
     <!-- ==== -->
-      <!-- font awesome -->
+    <!-- font awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -22,36 +22,72 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-<!-- ===== -->
-
-    
+    <!-- ===== -->
   </head>
   <body>
-    <nav class="flex sm:justify-between items-center w-full sm:max-w-7xl mx-auto pt-4 flex-col gap-4 sm:flex-row ">
+    <nav
+      class="flex sm:justify-between items-center w-full sm:max-w-7xl mx-auto pt-4 flex-col gap-4 sm:flex-row"
+    >
       <div class="left-nav flex items-center gap-2">
         <img class="w-10" src="./assets/github-logo.png" alt="" />
         <div class="font-semibold text-xl">Github issues Tracker</div>
       </div>
 
       <div class="right-nav relative">
-        <i class="fa-brands fa-sistrix absolute text-gray-400 left-3 top-[47%] 
-        -translate-y-1/2"></i>
-        <input type="text" class="rounded px-2 py-1 pl-8 border-gray-300 text-gray-600 " placeholder="Search issue" />
-        <button class="bg-purple-800 px-2 py-1 text-white rounded "> <i class="fa-solid fa-plus text-sm "></i> New Issue</button>
+        <i
+          class="fa-brands fa-sistrix absolute text-gray-400 left-3 top-[47%] -translate-y-1/2"
+        ></i>
+        <input
+          type="text"
+          class="rounded px-2 py-1 pl-8 border-gray-300 text-gray-600"
+          placeholder="Search issue"
+        />
+        <button class="bg-purple-800 px-2 py-1 text-white rounded">
+          <i class="fa-solid fa-plus text-sm"></i> New Issue
+        </button>
       </div>
     </nav>
 
-    <main class="pt-10 ">
+    <main class="pt-10">
       <!-- bg-purple-800 text-white -->
-        <div class="tab-div tab-div shadow-[0_0_15px_rgba(0,0,0,0.1)] py-4 flex gap-3 items-center mx-auto w-[85%] justify-center sm:justify-start">
-            <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded "> All</button>
-            <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded "> Open</button>
-            <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded "> Closed</button>
+      <div
+        class="tab-div shadow-[0_0_15px_rgba(0,0,0,0.1)] py-4 pl-4 flex gap-3 items-center mx-auto w-[85%] justify-center sm:justify-start"
+      >
+        <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded">
+          All
+        </button>
+        <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded">
+          Open
+        </button>
+        <button class="border border-gray-400 px-9 py-1 text-gray-600 rounded">
+          Closed
+        </button>
+      </div>
+      <!-- end all tab section -->
+      <section class="total-issues-section">
+        <div class="shadow-[0_0_15px_rgba(0,0,0,0.1)] mx-auto w-[85%] my-4 flex justify-between p-3">
+          <div class="total-issues flex items-center">
+            <img  class="bg-gray-400 rounded-full w-9 h-9" src="./assets/Aperture.png" alt="" />
+            <div class="issues-count p-2">
+              <div class="issue-num font-bold">50 Issues</div>
+              <p class="">Track & manage your project issues</p>
+            </div>
+          </div>
 
-
+          <div class="issue-status flex justify-end items-center gap-4 text-sm ">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Open
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-purple-500"></span>
+              Closed
+            </div>
+          </div>
         </div>
-
-
+      </section>
+      <!-- end total issue count section -->
+       
     </main>
 
     <script src="/script.js"></script>
