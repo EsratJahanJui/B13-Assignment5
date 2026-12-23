@@ -12,14 +12,21 @@ const displayIssues = (issues) => {
   issues.forEach((issue) => {
     const card = document.createElement("div");
     // border color change by status
-    const borderColor = issue.status == "open" ? "border-emerald-500" : "border-purple-500"
+    const borderColor = issue.status == "open" ? "border-emerald-500" : "border-purple-500" ;
+    // for priority badge color
+    let defaultPriority = "bg-gray-100 text-gray-500"
+    if (issue.priority === "high") defaultPriority = "bg-red-100 text-red-500"
+    if(issue.priority === "medium") 
+      defaultPriority = "bg-yellw-100 text-yellow-500"
+
+
 
     card.innerHTML = `
-   <div class="issue-card shadow-[0_0_15px_rgba(0,0,0,0.1)] px-4 border-t-3  ${borderColor} ">
+   <div class="issue-card shadow-[0_0_15px_rgba(0,0,0,0.1)] px-4 border-t-3 rounded-lg  ${borderColor} ">
           <div class="priority-section flex justify-between py-4 ">
             <img src="./assets/Open-Status.png" alt="" />
             <span
-              class="px-4 py-1 rounded-full bg-red-100 text-red-500 text-xs font-medium"
+              class="px-4 py-1 rounded-full  ${defaultPriority} text-xs font-medium uppercase"
             >
               ${issue.priority}
             </span>
