@@ -11,10 +11,12 @@ const displayIssues = (issues) => {
   container.innerHTML = "";
   issues.forEach((issue) => {
     const card = document.createElement("div");
+    // border color change by status
+    const borderColor = issue.status == "open" ? "border-emerald-500" : "border-purple-500"
 
     card.innerHTML = `
-   <div class="issue-card px-4 border-t-3 border-emerald-500 gap-3">
-          <div class="priority-section flex justify-between py-4">
+   <div class="issue-card shadow-[0_0_15px_rgba(0,0,0,0.1)] px-4 border-t-3  ${borderColor} ">
+          <div class="priority-section flex justify-between py-4 ">
             <img src="./assets/Open-Status.png" alt="" />
             <span
               class="px-4 py-1 rounded-full bg-red-100 text-red-500 text-xs font-medium"
@@ -23,9 +25,9 @@ const displayIssues = (issues) => {
             </span>
           </div>
           <div class="title-des space-y-2">
-            <h3 class="card-title font-bold">
+            <h3 class="card-title font-bold line-clamp-1">
             ${issue.title}</h3>
-            <div class="card-des text-gray-400">${issue.description}</div>
+            <div class="card-des text-gray-400 line-clamp-3">${issue.description}</div>
           </div>
           <div class="card-label py-3 flex gap-4">
             <span
